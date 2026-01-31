@@ -54,8 +54,8 @@ I created a free, open-source Valentine's website generator that lets anyone cre
 - 📱 Mobile-friendly
 - 💯 Free forever
 
-Demo: https://end2endai.github.io/valentine-website-2025
-GitHub: https://github.com/End2EndAI/valentine-website-2025
+Demo: https://dems-code.github.io/valentine-website-2025
+GitHub: https://github.com/Dems-code/valentine-website-2025
 ```
 
 ## ✨ Features
